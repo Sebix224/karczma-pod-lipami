@@ -69,7 +69,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(251,245,236,.94);backdro
 .logo small{display:block;font:700 .6rem "DM Sans",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--olive);margin-top:5px}
 .menu{display:flex;gap:28px;list-style:none;font-weight:500}
 .menu a:hover{color:var(--terra)}
-.menu a,.logo span,.btn{white-space:nowrap}
+.menu a,.logo span,.btn,a[href^="tel:"]{white-space:nowrap}
 @media (max-width:1180px){.menu{gap:18px}.nav .btn-sm{display:none}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font-size:.98rem;transition:background .2s,transform .2s,opacity .2s}
 .btn:hover:not(:disabled){transform:translateY(-2px)}
@@ -374,7 +374,7 @@ footer details a{text-decoration:underline}
     <div class="sec-head">
       <p class="kicker">Rezerwacja</p>
       <h2>Zarezerwuj stolik</h2>
-      <p>Wybierz dzień, godzinę i liczbę osób – rezerwacja przyjdzie do nas SMS-em, a my oddzwonimy, żeby ją potwierdzić. Większe przyjęcia najlepiej ustalić przez telefon: 787 081 383.</p>
+      <p>Wybierz dzień, godzinę i liczbę osób – rezerwacja przyjdzie do nas SMS-em, a my oddzwonimy, żeby ją potwierdzić. Większe przyjęcia najlepiej ustalić przez telefon: <a href="tel:+48787081383">787&nbsp;081&nbsp;383</a>.</p>
     </div>
     <form class="reserve" id="reserve">
       <label>Data<input type="date" id="r-date" required></label>
@@ -420,14 +420,14 @@ footer details a{text-decoration:underline}
 
 <footer>
   <img src="img/logo.png" alt="" width="64" height="64">
-  © 2026 Karczma Pod Lipami · ul. Szpitalna 5, 43-450 Ustroń · tel. 787 081 383<br>
+  © 2026 Karczma Pod Lipami · ul. Szpitalna 5, 43-450 Ustroń · tel. 787&nbsp;081&nbsp;383<br>
   Strona: Sebastian Jakubiec
   <details>
     <summary>Prywatność i dane osobowe</summary>
     <div>
-      <p><b>Kto przetwarza dane:</b> Karczma Pod Lipami, ul. Szpitalna 5, 43-450 Ustroń, tel. 787 081 383, e-mail: stodolapodlipami@gmail.com.</p>
+      <p><b>Kto przetwarza dane:</b> Karczma Pod Lipami, ul. Szpitalna 5, 43-450 Ustroń, tel. 787&nbsp;081&nbsp;383, e-mail: stodolapodlipami@gmail.com.</p>
       <p><b>Jakie dane i po co:</b> imię i numer telefonu (oraz ewentualne uwagi) podane w zamówieniu na wynos albo w rezerwacji stolika – wyłącznie po to, żeby zrealizować zamówienie lub rezerwację i skontaktować się w tej sprawie (art. 6 ust. 1 lit. b RODO). Podanie danych jest dobrowolne, ale bez nich nie przyjmiemy zamówienia ani rezerwacji.</p>
-      <p><b>Jak to działa:</b> strona przygotowuje treść SMS-a z zamówieniem lub rezerwacją, a Ty wysyłasz go ze swojego telefonu na nasz numer 787 081 383. Strona nie wysyła tych danych na żaden serwer. Nie przekazujemy ich nikomu innemu i nie wykorzystujemy do reklamy. Przechowujemy je tylko tak długo, jak to potrzebne do realizacji zamówienia lub rezerwacji i ewentualnych rozliczeń.</p>
+      <p><b>Jak to działa:</b> strona przygotowuje treść SMS-a z zamówieniem lub rezerwacją, a Ty wysyłasz go ze swojego telefonu na nasz numer 787&nbsp;081&nbsp;383. Strona nie wysyła tych danych na żaden serwer. Nie przekazujemy ich nikomu innemu i nie wykorzystujemy do reklamy. Przechowujemy je tylko tak długo, jak to potrzebne do realizacji zamówienia lub rezerwacji i ewentualnych rozliczeń.</p>
       <p><b>Twoje prawa:</b> masz prawo dostępu do swoich danych, ich sprostowania, usunięcia lub ograniczenia przetwarzania, a także prawo skargi do Prezesa UODO. Wystarczy zadzwonić albo napisać na adres powyżej.</p>
       <p><b>Inne:</b> strona zapamiętuje zawartość koszyka tylko w Twojej przeglądarce. Mapa dojazdu pochodzi z Map Google, a czcionki z Google Fonts. Kod QR na komputerze rysuje biblioteka pobierana z cdnjs.cloudflare.com – treść zamówienia nie jest nigdzie wysyłana.</p>
     </div>
