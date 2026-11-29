@@ -135,7 +135,7 @@ button.dish-ico{cursor:zoom-in}
 .lightbox{position:fixed;inset:0;z-index:120;background:rgba(20,12,6,.9);display:grid;place-items:center;padding:20px}
 .lightbox[hidden]{display:none}
 .lightbox figure{max-width:min(900px,100%);max-height:100%;display:grid;gap:10px;justify-items:center}
-.lightbox img{max-height:80vh;width:auto;border-radius:14px}
+.lightbox img{max-height:80vh;max-width:100%;width:auto;border-radius:14px}
 .lightbox figcaption{color:#fff;font-family:Fraunces,serif;font-size:1.3rem;text-align:center}
 .lb-close{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;font-size:1.5rem;cursor:pointer}
 
@@ -482,12 +482,12 @@ footer details p{margin-bottom:8px}
 
 <script>
 (() => {
-  // Menu z karty Karczmy (PDF otrzymany 22.11.2026). img = numer zdjęcia w img/dania i img/min.
+  // Menu z karty Karczmy (PDF otrzymany 22.11.2026). img = numer zdjęcia w img/dania i img/min (min = inna miniatura, opcjonalnie).
   const CATS = [["wszystko","Wszystko"],["zakaski","Zakąski"],["zupy","Zupy"],["ryby","Dania rybne"],["miesne","Dania mięsne"],["pierogi","Pierogi"],["wege","Wegetariańskie"],["dzieci","Dla dzieci"],["dodatki","Dodatki"],["desery","Desery"],["napoje","Napoje"],["piwa","Piwa"]];
   const NOTES = {pierogi:"Pierogi rzemieślnicze – porcja 8 sztuk.", piwa:"Butelkowe 0,5 l, beczkowe 0,3 l i 0,5 l. Piwa podajemy tylko na miejscu."};
   const MENU = [
     {id:1,cat:"zakaski",name:"Sałatka z grillowanym kurczakiem",desc:"Podawana z bagietką czosnkową; sałata lodowa, pomidorki koktajlowe, ogórek zielony, czerwona cebula, kukurydza, grillowany kurczak, sos winegret",price:35,ico:"🥗"},
-    {id:2,cat:"zakaski",name:"Grillowany oscypek (3 szt.)",desc:"Mix sałat, żurawina",price:24,ico:"🧀",img:"12"},
+    {id:2,cat:"zakaski",name:"Grillowany oscypek (3 szt.)",desc:"Mix sałat, żurawina",price:24,ico:"🧀",img:"25"},
     {id:3,cat:"zakaski",name:"Krążki cebulowe (10 szt.)",desc:"Podawane z sosem czosnkowym",price:20,ico:"🧅"},
     {id:4,cat:"zakaski",name:"Smalec z cebulką i skwarkami",desc:"Pieczywo, smalec z wyrobu własnego, ogórek kiszony, cebula",price:18,ico:"🍞",img:"18"},
     {id:5,cat:"zakaski",name:"Ziemniaki z gzikiem",desc:"150 g",price:15,ico:"🥔"},
@@ -496,21 +496,21 @@ footer details p{margin-bottom:8px}
     {id:8,cat:"zupy",name:"Kwaśnica na wędzonym żeberku",desc:"350 ml, podawana z pieczywem",price:20,ico:"🥣",img:"16"},
     {id:9,cat:"ryby",name:"Pstrąg z grilla",desc:"350–400 g; frytki, masło czosnkowe, zestaw surówek",price:55,ico:"🐟",img:"01"},
     {id:10,cat:"ryby",name:"Sandacz z pieca",desc:"150–200 g; pieczony ziemniak z masłem czosnkowym i zieloną pietruszką, szpinak na maśle",price:65,ico:"🐟",img:"02"},
-    {id:11,cat:"miesne",name:"Kotlet schabowy",desc:"200 g; ziemniaki opiekane, zestaw surówek",price:45,ico:"🍖",img:"11"},
-    {id:12,cat:"miesne",name:"Pieczeń wieprzowa",desc:"250–300 g; kluski śląskie, zestaw surówek",price:45,ico:"🍖",img:"08"},
-    {id:13,cat:"miesne",name:"Placki z gulaszem (3 szt.)",desc:"Placki ziemniaczane, gulasz wieprzowy, ogórek kiszony",price:45,ico:"🥘",img:"07"},
+    {id:11,cat:"miesne",name:"Kotlet schabowy",desc:"200 g; ziemniaki opiekane, zestaw surówek",price:45,ico:"🍖",img:"32"},
+    {id:12,cat:"miesne",name:"Pieczeń wieprzowa",desc:"250–300 g; kluski śląskie, zestaw surówek",price:45,ico:"🍖",img:"31"},
+    {id:13,cat:"miesne",name:"Placki z gulaszem (3 szt.)",desc:"Placki ziemniaczane, gulasz wieprzowy, ogórek kiszony",price:45,ico:"🥘",img:"33"},
     {id:14,cat:"miesne",name:"Żeberko na kapuście zasmażanej",desc:"250 g; ziemniaczki opiekane",price:43,ico:"🍖",img:"14"},
     {id:15,cat:"miesne",name:"Golonko pieczone",desc:"600–800 g; podawane na kapuście zasmażanej z pieczonym ziemniakiem",price:75,ico:"🍖",img:"13"},
     {id:16,cat:"miesne",name:"Rolada wołowa w sosie pieczeniowym",desc:"200 g; kluski śląskie, czerwona kapusta",price:50,ico:"🥩",img:"04"},
-    {id:17,cat:"miesne",name:"Udziec jagnięcy",desc:"150–200 g; pieczony ziemniak nadziewany boczkiem z cebulą, kapusta zasmażana",price:87,ico:"🍖",img:"06"},
-    {id:18,cat:"miesne",name:"Filet z kurczaka w chrupiącej panierce",desc:"200 g; frytki, zestaw surówek, sos czosnkowy",price:40,ico:"🍗"},
+    {id:17,cat:"miesne",name:"Udziec jagnięcy",desc:"150–200 g; pieczony ziemniak nadziewany boczkiem z cebulą, kapusta zasmażana",price:87,ico:"🍖",img:"23"},
+    {id:18,cat:"miesne",name:"Filet z kurczaka w chrupiącej panierce",desc:"200 g; frytki, zestaw surówek, sos czosnkowy",price:40,ico:"🍗",img:"27"},
     {id:19,cat:"miesne",name:"Grillowany filet z kurczaka z oscypkiem",desc:"200 g; frytki, zestaw surówek, żurawina",price:42,ico:"🍗"},
     {id:20,cat:"miesne",name:"Filet z indyka w sosie pieczarkowym",desc:"200 g; kluski śląskie, zestaw surówek",price:40,ico:"🍗",img:"03"},
-    {id:21,cat:"pierogi",name:"Pierogi z mięsem",desc:"8 szt.",price:36,ico:"🥟"},
-    {id:22,cat:"pierogi",name:"Pierogi z kapustą i grzybami",desc:"8 szt.",price:33,ico:"🥟"},
+    {id:21,cat:"pierogi",name:"Pierogi z mięsem",desc:"8 szt.",price:36,ico:"🥟",img:"24"},
+    {id:22,cat:"pierogi",name:"Pierogi z kapustą i grzybami",desc:"8 szt.",price:33,ico:"🥟",img:"24"},
     {id:23,cat:"pierogi",name:"Pierogi z truskawkami",desc:"8 szt.",price:33,ico:"🥟"},
-    {id:24,cat:"pierogi",name:"Pierogi ukraińskie",desc:"8 szt.",price:33,ico:"🥟"},
-    {id:25,cat:"pierogi",name:"Pierogi ze szpinakiem",desc:"8 szt.",price:33,ico:"🥟"},
+    {id:24,cat:"pierogi",name:"Pierogi ukraińskie",desc:"8 szt.",price:33,ico:"🥟",img:"24"},
+    {id:25,cat:"pierogi",name:"Pierogi ze szpinakiem",desc:"8 szt.",price:33,ico:"🥟",img:"24"},
     {id:26,cat:"wege",name:"Placki ziemniaczane ze śmietaną (4 szt.)",desc:"",price:25,ico:"🥔"},
     {id:27,cat:"wege",name:"Placki ziemniaczane z sosem pieczarkowym (4 szt.)",desc:"",price:30,ico:"🥔"},
     {id:28,cat:"wege",name:"Kluski śląskie z sosem pieczarkowym (10 szt.)",desc:"",price:18,ico:"🍄"},
@@ -526,8 +526,8 @@ footer details p{margin-bottom:8px}
     {id:38,cat:"dodatki",name:"Zestaw surówek / kapusta zasmażana",desc:"150 g",price:10,ico:"🥗"},
     {id:39,cat:"dodatki",name:"Bukiet gotowanych warzyw",desc:"150 g",price:12,ico:"🥦"},
     {id:40,cat:"dodatki",name:"Sos: ketchup, majonez, musztarda lub czosnkowy",desc:"",price:5,ico:"🥫"},
-    {id:41,cat:"desery",name:"Szarlotka na ciepło",desc:"150 g; 2 gałki lodów, bita śmietana",price:25,ico:"🥧"},
-    {id:42,cat:"desery",name:"Torcik miodowy",desc:"120 g",price:15,ico:"🍰"},
+    {id:41,cat:"desery",name:"Szarlotka na ciepło",desc:"150 g; 2 gałki lodów, bita śmietana",price:25,ico:"🥧",img:"26"},
+    {id:42,cat:"desery",name:"Torcik miodowy",desc:"120 g",price:15,ico:"🍰",img:"29"},
     {id:43,cat:"desery",name:"Pucharek lodowy z owocami",desc:"3 gałki lodów, owoce, bita śmietana, polewa",price:24,ico:"🍨"},
     {id:44,cat:"desery",name:"Pucharek lodowy z advocatem",desc:"3 gałki lodów, advocat, bita śmietana",price:24,ico:"🍨"},
     {id:45,cat:"desery",name:"Kawa mrożona z lodami",desc:"2 gałki lodów, bita śmietana",price:24,ico:"🥤"},
@@ -535,14 +535,14 @@ footer details p{margin-bottom:8px}
     {id:47,cat:"napoje",name:"Kawa czarna z ekspresu",desc:"200 ml",price:10,ico:"☕"},
     {id:48,cat:"napoje",name:"Kawa biała z ekspresu",desc:"200 ml",price:12,ico:"☕"},
     {id:49,cat:"napoje",name:"Espresso",desc:"40 ml",price:9,ico:"☕"},
-    {id:50,cat:"napoje",name:"Cappuccino",desc:"200 ml",price:15,ico:"☕"},
-    {id:51,cat:"napoje",name:"Latte",desc:"200 ml",price:17,ico:"☕"},
+    {id:50,cat:"napoje",name:"Cappuccino",desc:"200 ml",price:15,ico:"☕",img:"22"},
+    {id:51,cat:"napoje",name:"Latte",desc:"200 ml",price:17,ico:"☕",img:"30"},
     {id:52,cat:"napoje",name:"Herbata Richmont",desc:"450 ml",price:13,ico:"🍵"},
-    {id:53,cat:"napoje",name:"Coca-Cola, Fanta, Sprite",desc:"250 ml",price:9,ico:"🥤"},
+    {id:53,cat:"napoje",name:"Coca-Cola, Fanta, Sprite",desc:"250 ml",price:9,ico:"🥤",img:"36"},
     {id:54,cat:"napoje",name:"Kinley tonic",desc:"250 ml",price:9,ico:"🥤"},
     {id:55,cat:"napoje",name:"Woda „Kropla Beskidu”",desc:"300 ml",price:8,ico:"💧"},
-    {id:56,cat:"napoje",name:"Sok Cappy",desc:"300 ml",price:9,ico:"🧃"},
-    {id:57,cat:"napoje",name:"Kofola",desc:"500 ml",price:12,ico:"🥤"},
+    {id:56,cat:"napoje",name:"Sok Cappy",desc:"300 ml",price:9,ico:"🧃",img:"37"},
+    {id:57,cat:"napoje",name:"Kofola",desc:"500 ml",price:12,ico:"🥤",img:"40"},
     {id:58,cat:"piwa",name:"Tyskie",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true},
     {id:59,cat:"piwa",name:"Kozel jasny",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true},
     {id:60,cat:"piwa",name:"Żywiec",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true},
@@ -551,16 +551,16 @@ footer details p{margin-bottom:8px}
     {id:63,cat:"piwa",name:"Cieszyn Pilsner",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true},
     {id:64,cat:"piwa",name:"Cieszyn Lager",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true},
     {id:65,cat:"piwa",name:"Cieszyn Pszeniczne",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true},
-    {id:66,cat:"piwa",name:"Piwo z Księstwa Cieszyńskiego",desc:"butelka 0,5 l",price:18,ico:"🍺",onsite:true},
-    {id:67,cat:"piwa",name:"Piwo czeskie",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true},
-    {id:68,cat:"piwa",name:"Kozel Jasny z beczki",desc:"0,3 l · 10 zł / 0,5 l · 12 zł",price:10,priceText:"od 10 zł",ico:"🍺",onsite:true},
-    {id:69,cat:"piwa",name:"Kozel Ciemny z beczki",desc:"0,3 l · 10 zł / 0,5 l · 12 zł",price:10,priceText:"od 10 zł",ico:"🍺",onsite:true},
-    {id:70,cat:"piwa",name:"Pilsner z beczki",desc:"0,3 l · 12 zł / 0,5 l · 15 zł",price:12,priceText:"od 12 zł",ico:"🍺",onsite:true},
+    {id:66,cat:"piwa",name:"Piwo z Księstwa Cieszyńskiego",desc:"butelka 0,5 l",price:18,ico:"🍺",onsite:true,img:"38"},
+    {id:67,cat:"piwa",name:"Piwo czeskie",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true,img:"39"},
+    {id:68,cat:"piwa",name:"Kozel Jasny z beczki",desc:"0,3 l · 10 zł / 0,5 l · 12 zł",price:10,priceText:"od 10 zł",ico:"🍺",onsite:true,img:"28"},
+    {id:69,cat:"piwa",name:"Kozel Ciemny z beczki",desc:"0,3 l · 10 zł / 0,5 l · 12 zł",price:10,priceText:"od 10 zł",ico:"🍺",onsite:true,img:"28",min:"28b"},
+    {id:70,cat:"piwa",name:"Pilsner z beczki",desc:"0,3 l · 12 zł / 0,5 l · 15 zł",price:12,priceText:"od 12 zł",ico:"🍺",onsite:true,img:"28",min:"28c"},
     {id:71,cat:"piwa",name:"Sok do piwa",desc:"",price:2,ico:"🍓",onsite:true},
     {id:72,cat:"piwa",name:"Piwo Free 0%",desc:"0,5 l, różne smaki",price:12,ico:"🍺"},
     {id:73,cat:"piwa",name:"Karmi Classic 0%",desc:"0,5 l",price:12,ico:"🍺"}
   ];
-  const GALLERY = [["13","Golonko pieczone"],["04","Rolada wołowa z kluskami śląskimi"],["01","Pstrąg z grilla"],["06","Udziec jagnięcy"],["11","Kotlet schabowy"],["08","Pieczeń wieprzowa"],["02","Sandacz z pieca"],["07","Placki z gulaszem"],["03","Filet z indyka w sosie pieczarkowym"],["12","Grillowany oscypek i przystawki"],["05","Naleśniki z serem"],["09","Rolada wołowa"],["15","Żeberko na kapuście zasmażanej"],["16","Kwaśnica na wędzonym żeberku"],["20","Żurek z jajkiem i białą kiełbasą"],["19","Smalec z cebulką i skwarkami"]];
+  const GALLERY = [["13","Golonko pieczone"],["04","Rolada wołowa z kluskami śląskimi"],["01","Pstrąg z grilla"],["23","Udziec jagnięcy"],["32","Kotlet schabowy"],["31","Pieczeń wieprzowa"],["02","Sandacz z pieca"],["33","Placki z gulaszem"],["03","Filet z indyka w sosie pieczarkowym"],["25","Grillowany oscypek"],["05","Naleśniki z serem"],["09","Rolada wołowa"],["15","Żeberko na kapuście zasmażanej"],["16","Kwaśnica na wędzonym żeberku"],["20","Żurek z jajkiem i białą kiełbasą"],["19","Smalec z cebulką i skwarkami"],["24","Pierogi"],["27","Filet z kurczaka w chrupiącej panierce"],["26","Szarlotka na ciepło"],["29","Torcik miodowy"]];
   const STORE = 'karczma-pod-lipami-koszyk';
   const RANGES = {"0":[10,21],"1":[12,21],"2":[12,21],"3":[12,21],"4":[12,21],"5":[12,21],"6":[10,21]};
   const DAY_NAMES = ['Niedziela', 'Poniedziałek', 'Wtorek', 'Środa', 'Czwartek', 'Piątek', 'Sobota'];
@@ -635,7 +635,7 @@ footer details p{margin-bottom:8px}
   const dishHtml = d => `
       <article class="dish">
         ${d.img
-          ? `<button type="button" class="dish-ico" data-zoom="${d.img}" data-cap="${d.name}" aria-label="Powiększ zdjęcie: ${d.name}"><img src="img/min/${d.img}.jpg" alt="" width="64" height="64" loading="lazy"></button>`
+          ? `<button type="button" class="dish-ico" data-zoom="${d.img}" data-cap="${d.name}" aria-label="Powiększ zdjęcie: ${d.name}"><img src="img/min/${d.min || d.img}.jpg" alt="" width="64" height="64" loading="lazy"></button>`
           : `<div class="dish-ico" aria-hidden="true">${d.ico}</div>`}
         <div>
           <h3>${d.name}${(d.tags || []).map(t => `<span class="badge ${t}">${t}</span>`).join('')}</h3>
