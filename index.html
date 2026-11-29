@@ -447,7 +447,6 @@ footer details a{text-decoration:underline}
       Kozel jasny (butelka) – fot. <a href="https://commons.wikimedia.org/wiki/File:Velkopopovick%C3%BD_Kozel,_Sv%C4%9Btl%C3%BD_le%C5%BE%C3%A1k.jpg" target="_blank" rel="noopener">Aw58</a>, licencja <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pl" target="_blank" rel="noopener">CC BY-SA 4.0</a>;
       Żywiec – fot. <a href="https://commons.wikimedia.org/wiki/File:Zywiec_Beer.JPG" target="_blank" rel="noopener">LeeKeoma</a>, domena publiczna;
       Żubr – fot. <a href="https://commons.wikimedia.org/wiki/File:Zubr_maj2016_small_pk.jpg" target="_blank" rel="noopener">Nescitus</a>, licencja <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pl" target="_blank" rel="noopener">CC BY-SA 4.0</a>;
-      Cieszyn Lager i Pszeniczne – fot. <a href="https://commons.wikimedia.org/wiki/File:Browar_Zamkowy_Cieszyn_-_Lager.png" target="_blank" rel="noopener">Browar Zamkowy Cieszyn</a>, licencja <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pl" target="_blank" rel="noopener">CC BY-SA 4.0</a>;
       Karmi – fot. <a href="https://commons.wikimedia.org/wiki/File:Bottles_of_Karmi_Classic_Beer.jpg" target="_blank" rel="noopener">Jakub T. Jankiewicz</a>, licencja <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pl" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
       Pozostałe zdjęcia: Karczma Pod Lipami.</p>
     </div>
@@ -509,9 +508,9 @@ footer details a{text-decoration:underline}
   const MENU = [
     {id:1,cat:"zakaski",name:"Sałatka z grillowanym kurczakiem",desc:"Podawana z bagietką czosnkową; sałata lodowa, pomidorki koktajlowe, ogórek zielony, czerwona cebula, kukurydza, grillowany kurczak, sos winegret",price:35,ico:"🥗"},
     {id:2,cat:"zakaski",name:"Grillowany oscypek (3 szt.)",desc:"Mix sałat, żurawina",price:24,ico:"🧀",img:"25"},
-    {id:3,cat:"zakaski",name:"Krążki cebulowe (10 szt.)",desc:"Podawane z sosem czosnkowym",price:20,ico:"🧅"},
+    {id:3,cat:"zakaski",name:"Krążki cebulowe (10 szt.)",desc:"Podawane z sosem czosnkowym",price:20,ico:"🧅",img:"70"},
     {id:4,cat:"zakaski",name:"Smalec z cebulką i skwarkami",desc:"Pieczywo, smalec z wyrobu własnego, ogórek kiszony, cebula",price:18,ico:"🍞",img:"18"},
-    {id:5,cat:"zakaski",name:"Ziemniaki z gzikiem",desc:"150 g",price:15,ico:"🥔"},
+    {id:5,cat:"zakaski",name:"Ziemniaki z gzikiem",desc:"150 g",price:15,ico:"🥔",img:"68"},
     {id:6,cat:"zupy",name:"Rosół domowy z makaronem",desc:"350 ml",price:17,ico:"🍲"},
     {id:7,cat:"zupy",name:"Żurek z jajkiem i białą kiełbasą",desc:"350 ml, podawany z pieczywem",price:22,ico:"🥣",img:"20"},
     {id:8,cat:"zupy",name:"Kwaśnica na wędzonym żeberku",desc:"350 ml, podawana z pieczywem",price:20,ico:"🥣",img:"16"},
@@ -539,7 +538,7 @@ footer details a{text-decoration:underline}
     {id:30,cat:"wege",name:"Ser panierowany",desc:"200 g; frytki, zestaw surówek, sos czosnkowy",price:40,ico:"🧀"},
     {id:31,cat:"dzieci",name:"Pierogi z truskawkami (6 szt.)",desc:"",price:23,ico:"🥟"},
     {id:32,cat:"dzieci",name:"Nuggetsy z frytkami (6 szt.)",desc:"",price:24,ico:"🍗"},
-    {id:33,cat:"dzieci",name:"Stripsy z frytkami (2 szt.)",desc:"",price:24,ico:"🍗"},
+    {id:33,cat:"dzieci",name:"Stripsy z frytkami (2 szt.)",desc:"",price:24,ico:"🍗",img:"69"},
     {id:34,cat:"dzieci",name:"Naleśniki z serem (2 szt.)",desc:"",price:26,ico:"🥞",img:"65"},
     {id:35,cat:"dodatki",name:"Kluski śląskie z sosem (10 szt.)",desc:"",price:18,ico:"🍽️"},
     {id:36,cat:"dodatki",name:"Frytki",desc:"150 g",price:12,ico:"🍟"},
@@ -568,17 +567,17 @@ footer details a{text-decoration:underline}
     {id:59,cat:"piwa",name:"Kozel jasny",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true,img:"52"},
     {id:60,cat:"piwa",name:"Żywiec",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true,img:"53"},
     {id:61,cat:"piwa",name:"Żubr",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true,img:"54"},
-    {id:62,cat:"piwa",name:"Cieszyn Porter",desc:"butelka 0,5 l",price:18,ico:"🍺",onsite:true},
-    {id:63,cat:"piwa",name:"Cieszyn Pilsner",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true},
-    {id:64,cat:"piwa",name:"Cieszyn Lager",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true,img:"55"},
-    {id:65,cat:"piwa",name:"Cieszyn Pszeniczne",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true,img:"56"},
+    {id:62,cat:"piwa",name:"Cieszyn Porter",desc:"butelka 0,5 l",price:18,ico:"🍺",onsite:true,img:"66",min:"66d"},
+    {id:63,cat:"piwa",name:"Cieszyn Pilsner",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true,img:"66",min:"66a"},
+    {id:64,cat:"piwa",name:"Cieszyn Lager",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true,img:"66",min:"66b"},
+    {id:65,cat:"piwa",name:"Cieszyn Pszeniczne",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true,img:"66",min:"66c"},
     {id:66,cat:"piwa",name:"Piwo z Księstwa Cieszyńskiego",desc:"butelka 0,5 l",price:18,ico:"🍺",onsite:true,img:"38"},
     {id:67,cat:"piwa",name:"Piwo czeskie",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true,img:"46"},
     {id:68,cat:"piwa",name:"Kozel Jasny z beczki",desc:"0,3 l · 10 zł / 0,5 l · 12 zł",price:10,priceText:"od 10 zł",ico:"🍺",onsite:true,img:"48"},
     {id:69,cat:"piwa",name:"Kozel Ciemny z beczki",desc:"0,3 l · 10 zł / 0,5 l · 12 zł",price:10,priceText:"od 10 zł",ico:"🍺",onsite:true,img:"49"},
     {id:70,cat:"piwa",name:"Pilsner z beczki",desc:"0,3 l · 12 zł / 0,5 l · 15 zł",price:12,priceText:"od 12 zł",ico:"🍺",onsite:true,img:"50"},
     {id:71,cat:"piwa",name:"Sok do piwa",desc:"",price:2,ico:"🍓",onsite:true,img:"47"},
-    {id:72,cat:"piwa",name:"Piwo Free 0%",desc:"0,5 l, różne smaki",price:12,ico:"🍺"},
+    {id:72,cat:"piwa",name:"Piwo Free 0%",desc:"0,5 l, różne smaki",price:12,ico:"🍺",img:"67"},
     {id:73,cat:"piwa",name:"Karmi Classic 0%",desc:"0,5 l",price:12,ico:"🍺",img:"57"}
   ];
   const GALLERY = [["61","Golonko pieczone"],["04","Rolada wołowa z kluskami śląskimi"],["42","Pstrąg z grilla"],["23","Udziec jagnięcy"],["32","Kotlet schabowy"],["31","Pieczeń wieprzowa"],["02","Sandacz z pieca"],["33","Placki z gulaszem"],["03","Filet z indyka w sosie pieczarkowym"],["25","Grillowany oscypek"],["65","Naleśniki z serem"],["09","Rolada wołowa"],["15","Żeberko na kapuście zasmażanej"],["16","Kwaśnica na wędzonym żeberku"],["20","Żurek z jajkiem i białą kiełbasą"],["19","Smalec z cebulką i skwarkami"],["24","Pierogi"],["27","Filet z kurczaka w chrupiącej panierce"],["26","Szarlotka na ciepło"],["29","Torcik miodowy"],["62","Grillowany filet z kurczaka z oscypkiem"],["63","Pucharek lodowy z owocami"],["22","Cappuccino"],["30","Latte"]];
