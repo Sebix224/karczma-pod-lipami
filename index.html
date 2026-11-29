@@ -240,6 +240,7 @@ footer details{margin-top:10px}
 footer summary{cursor:pointer;text-decoration:underline;display:inline-block}
 footer details div{max-width:720px;margin:12px auto 0;text-align:left;line-height:1.6;font-size:.84rem}
 footer details p{margin-bottom:8px}
+footer details a{text-decoration:underline}
 
 .modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(43,29,18,.55)}
 .modal[hidden]{display:none}
@@ -431,6 +432,17 @@ footer details p{margin-bottom:8px}
       <p><b>Inne:</b> strona zapamiętuje zawartość koszyka tylko w Twojej przeglądarce. Mapa dojazdu pochodzi z Map Google, a czcionki z Google Fonts. Kod QR na komputerze rysuje biblioteka pobierana z cdnjs.cloudflare.com – treść zamówienia nie jest nigdzie wysyłana.</p>
     </div>
   </details>
+  <details>
+    <summary>Autorzy zdjęć napojów</summary>
+    <div>
+      <p>Cztery zdjęcia napojów pochodzą z Wikimedia Commons (przycięte i pomniejszone):
+      Coca-Cola – fot. <a href="https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0098_-_Coca-Cola_glass_bottle_(Germany).jpg" target="_blank" rel="noopener">Ralf Roletschek</a>, domena publiczna;
+      Kofola – fot. <a href="https://commons.wikimedia.org/wiki/File:Kofola_bottle.jpg" target="_blank" rel="noopener">Themightyquill</a>, licencja <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.pl" target="_blank" rel="noopener">CC BY-SA 2.0</a>;
+      piwo czeskie (Radegast) – fot. <a href="https://commons.wikimedia.org/wiki/File:Radegast_(Beer-_czech_republic).jpg" target="_blank" rel="noopener">Pernak</a>, licencja <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.pl" target="_blank" rel="noopener">CC BY-SA 3.0</a>;
+      sok do piwa – fot. <a href="https://commons.wikimedia.org/wiki/File:BerlinerWeisse.jpg" target="_blank" rel="noopener">Goldi64</a>, licencja <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.pl" target="_blank" rel="noopener">CC BY-SA 3.0</a>.
+      Pozostałe zdjęcia: Karczma Pod Lipami.</p>
+    </div>
+  </details>
 </footer>
 
 <button class="cart-btn" id="cart-btn" type="button"><span class="count" id="cart-count">0</span><span class="lbl" id="cart-lbl" aria-live="polite">Zobacz zamówienie</span><span class="tot" id="cart-total">0 zł</span></button>
@@ -494,7 +506,7 @@ footer details p{margin-bottom:8px}
     {id:6,cat:"zupy",name:"Rosół domowy z makaronem",desc:"350 ml",price:17,ico:"🍲"},
     {id:7,cat:"zupy",name:"Żurek z jajkiem i białą kiełbasą",desc:"350 ml, podawany z pieczywem",price:22,ico:"🥣",img:"20"},
     {id:8,cat:"zupy",name:"Kwaśnica na wędzonym żeberku",desc:"350 ml, podawana z pieczywem",price:20,ico:"🥣",img:"16"},
-    {id:9,cat:"ryby",name:"Pstrąg z grilla",desc:"350–400 g; frytki, masło czosnkowe, zestaw surówek",price:55,ico:"🐟",img:"01"},
+    {id:9,cat:"ryby",name:"Pstrąg z grilla",desc:"350–400 g; frytki, masło czosnkowe, zestaw surówek",price:55,ico:"🐟",img:"42"},
     {id:10,cat:"ryby",name:"Sandacz z pieca",desc:"150–200 g; pieczony ziemniak z masłem czosnkowym i zieloną pietruszką, szpinak na maśle",price:65,ico:"🐟",img:"02"},
     {id:11,cat:"miesne",name:"Kotlet schabowy",desc:"200 g; ziemniaki opiekane, zestaw surówek",price:45,ico:"🍖",img:"32"},
     {id:12,cat:"miesne",name:"Pieczeń wieprzowa",desc:"250–300 g; kluski śląskie, zestaw surówek",price:45,ico:"🍖",img:"31"},
@@ -523,9 +535,9 @@ footer details p{margin-bottom:8px}
     {id:35,cat:"dodatki",name:"Kluski śląskie z sosem (10 szt.)",desc:"",price:18,ico:"🍽️"},
     {id:36,cat:"dodatki",name:"Frytki",desc:"150 g",price:12,ico:"🍟"},
     {id:37,cat:"dodatki",name:"Ziemniaki opiekane",desc:"150 g",price:12,ico:"🥔"},
-    {id:38,cat:"dodatki",name:"Zestaw surówek / kapusta zasmażana",desc:"150 g",price:10,ico:"🥗"},
+    {id:38,cat:"dodatki",name:"Zestaw surówek / kapusta zasmażana",desc:"150 g",price:10,ico:"🥗",img:"41"},
     {id:39,cat:"dodatki",name:"Bukiet gotowanych warzyw",desc:"150 g",price:12,ico:"🥦"},
-    {id:40,cat:"dodatki",name:"Sos: ketchup, majonez, musztarda lub czosnkowy",desc:"",price:5,ico:"🥫"},
+    {id:40,cat:"dodatki",name:"Sos: ketchup, majonez, musztarda lub czosnkowy",desc:"",price:5,ico:"🥫",img:"43"},
     {id:41,cat:"desery",name:"Szarlotka na ciepło",desc:"150 g; 2 gałki lodów, bita śmietana",price:25,ico:"🥧",img:"26"},
     {id:42,cat:"desery",name:"Torcik miodowy",desc:"120 g",price:15,ico:"🍰",img:"29"},
     {id:43,cat:"desery",name:"Pucharek lodowy z owocami",desc:"3 gałki lodów, owoce, bita śmietana, polewa",price:24,ico:"🍨"},
@@ -538,11 +550,11 @@ footer details p{margin-bottom:8px}
     {id:50,cat:"napoje",name:"Cappuccino",desc:"200 ml",price:15,ico:"☕",img:"22"},
     {id:51,cat:"napoje",name:"Latte",desc:"200 ml",price:17,ico:"☕",img:"30"},
     {id:52,cat:"napoje",name:"Herbata Richmont",desc:"450 ml",price:13,ico:"🍵"},
-    {id:53,cat:"napoje",name:"Coca-Cola, Fanta, Sprite",desc:"250 ml",price:9,ico:"🥤",img:"36"},
+    {id:53,cat:"napoje",name:"Coca-Cola, Fanta, Sprite",desc:"250 ml",price:9,ico:"🥤",img:"44"},
     {id:54,cat:"napoje",name:"Kinley tonic",desc:"250 ml",price:9,ico:"🥤"},
     {id:55,cat:"napoje",name:"Woda „Kropla Beskidu”",desc:"300 ml",price:8,ico:"💧"},
     {id:56,cat:"napoje",name:"Sok Cappy",desc:"300 ml",price:9,ico:"🧃",img:"37"},
-    {id:57,cat:"napoje",name:"Kofola",desc:"500 ml",price:12,ico:"🥤",img:"40"},
+    {id:57,cat:"napoje",name:"Kofola",desc:"500 ml",price:12,ico:"🥤",img:"45"},
     {id:58,cat:"piwa",name:"Tyskie",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true},
     {id:59,cat:"piwa",name:"Kozel jasny",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true},
     {id:60,cat:"piwa",name:"Żywiec",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true},
@@ -552,15 +564,15 @@ footer details p{margin-bottom:8px}
     {id:64,cat:"piwa",name:"Cieszyn Lager",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true},
     {id:65,cat:"piwa",name:"Cieszyn Pszeniczne",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true},
     {id:66,cat:"piwa",name:"Piwo z Księstwa Cieszyńskiego",desc:"butelka 0,5 l",price:18,ico:"🍺",onsite:true,img:"38"},
-    {id:67,cat:"piwa",name:"Piwo czeskie",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true,img:"39"},
+    {id:67,cat:"piwa",name:"Piwo czeskie",desc:"butelka 0,5 l",price:12,ico:"🍺",onsite:true,img:"46"},
     {id:68,cat:"piwa",name:"Kozel Jasny z beczki",desc:"0,3 l · 10 zł / 0,5 l · 12 zł",price:10,priceText:"od 10 zł",ico:"🍺",onsite:true,img:"28"},
     {id:69,cat:"piwa",name:"Kozel Ciemny z beczki",desc:"0,3 l · 10 zł / 0,5 l · 12 zł",price:10,priceText:"od 10 zł",ico:"🍺",onsite:true,img:"28",min:"28b"},
     {id:70,cat:"piwa",name:"Pilsner z beczki",desc:"0,3 l · 12 zł / 0,5 l · 15 zł",price:12,priceText:"od 12 zł",ico:"🍺",onsite:true,img:"28",min:"28c"},
-    {id:71,cat:"piwa",name:"Sok do piwa",desc:"",price:2,ico:"🍓",onsite:true},
+    {id:71,cat:"piwa",name:"Sok do piwa",desc:"",price:2,ico:"🍓",onsite:true,img:"47"},
     {id:72,cat:"piwa",name:"Piwo Free 0%",desc:"0,5 l, różne smaki",price:12,ico:"🍺"},
     {id:73,cat:"piwa",name:"Karmi Classic 0%",desc:"0,5 l",price:12,ico:"🍺"}
   ];
-  const GALLERY = [["13","Golonko pieczone"],["04","Rolada wołowa z kluskami śląskimi"],["01","Pstrąg z grilla"],["23","Udziec jagnięcy"],["32","Kotlet schabowy"],["31","Pieczeń wieprzowa"],["02","Sandacz z pieca"],["33","Placki z gulaszem"],["03","Filet z indyka w sosie pieczarkowym"],["25","Grillowany oscypek"],["05","Naleśniki z serem"],["09","Rolada wołowa"],["15","Żeberko na kapuście zasmażanej"],["16","Kwaśnica na wędzonym żeberku"],["20","Żurek z jajkiem i białą kiełbasą"],["19","Smalec z cebulką i skwarkami"],["24","Pierogi"],["27","Filet z kurczaka w chrupiącej panierce"],["26","Szarlotka na ciepło"],["29","Torcik miodowy"]];
+  const GALLERY = [["13","Golonko pieczone"],["04","Rolada wołowa z kluskami śląskimi"],["42","Pstrąg z grilla"],["23","Udziec jagnięcy"],["32","Kotlet schabowy"],["31","Pieczeń wieprzowa"],["02","Sandacz z pieca"],["33","Placki z gulaszem"],["03","Filet z indyka w sosie pieczarkowym"],["25","Grillowany oscypek"],["05","Naleśniki z serem"],["09","Rolada wołowa"],["15","Żeberko na kapuście zasmażanej"],["16","Kwaśnica na wędzonym żeberku"],["20","Żurek z jajkiem i białą kiełbasą"],["19","Smalec z cebulką i skwarkami"],["24","Pierogi"],["27","Filet z kurczaka w chrupiącej panierce"],["26","Szarlotka na ciepło"],["29","Torcik miodowy"]];
   const STORE = 'karczma-pod-lipami-koszyk';
   const RANGES = {"0":[10,21],"1":[12,21],"2":[12,21],"3":[12,21],"4":[12,21],"5":[12,21],"6":[10,21]};
   const DAY_NAMES = ['Niedziela', 'Poniedziałek', 'Wtorek', 'Środa', 'Czwartek', 'Piątek', 'Sobota'];
